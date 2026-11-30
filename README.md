@@ -14,7 +14,7 @@ Proyecto de análisis de datos y Business Intelligence enfocado en el estudio de
 
 Datos obtenidos del **Servicio Geológico Colombiano (SGC)**.
 
-Fuente oficial:
+Fuente oficial: https://www.sgc.gov.co/catalogo
 
 [Catálogo de Sismos del SGC](https://www.sgc.gov.co/catalogo)
 
@@ -60,7 +60,7 @@ Características principales:
 - NumPy
 - Matplotlib
 - Seaborn
-- Sklearn
+- Scikit-Learn
 
 ### Análisis Geoespacial
 
@@ -75,6 +75,20 @@ Características principales:
 
 - Jupyter Notebook
 - Microsoft Excel
+
+---
+
+### Componentes desarrollados en Python
+
+El notebook principal incluyó:
+
+- Limpieza y transformación de variables.
+- Clasificación de magnitudes mediante intervalos.
+- Generación de variables derivadas para análisis temporal.
+- Construcción de mapas de calor geoespaciales mediante Folium.
+- Identificación de concentraciones sísmicas mediante DBSCAN.
+- Análisis de relación entre magnitud y profundidad.
+- Generación de datasets procesados para Power BI.
 
 ---
 
@@ -174,14 +188,16 @@ Colombia-Seismic-Analysis
 │   └── Processed
 │
 ├── Images
-│
+│   ├── dashboard_magnitude_depth.png                   - Imagen Dashboard con frecuencia segun magnitud y profundidad  
+│   ├── dashboard_overview.png                          - Imagen Dashboard principal con los kpis principales
+│   └── dashboard_temporal.png                          - Imagen Dashboard con graficos temporales de sismos
 ├── Notebooks
-│   └── Colombia-Seismic-Analysis.ipynb
+│   └── Colombia-Seismic-Analysis.ipynb                 - Proyecto Python con la limpieza de datos
 │
 ├── Power BI
-│   └── Colombia-Seismic-Analysis.pbix
+│   └── Colombia-Seismic-Analysis.pbix                  - Proyecto en power Bi
 │
-├── README.md
+├── README.md                                           - Archivo readme, de resumen del proyecto
 ├── LICENSE
 └── .gitignore
 ```
